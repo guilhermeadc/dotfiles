@@ -3,3 +3,5 @@
 -- Add any additional options here
 
 vim.opt.exrc = true
+
+vim.opt.spelllang="pt_br,en_us"
